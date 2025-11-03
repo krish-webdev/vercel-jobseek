@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fb;
+}
+
+.header-container {
+  width: 100%;
+  background-color: #f8f9fb;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.top-strip {
+  background-color: #f1f0ff;
+  text-align: right;
+  padding: 50px 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.top-strip a {
+  color: #275aff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.company-section {
+  display: flex;
+  align-items: center;
+  padding: 30px 20px 50px 20px;
+  background-color: #f8f9fb;
+}
+
+.logo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+}
+
+.logo-text {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  font-size: 50px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.company-details {
+  flex: 1;
+  margin-left: 20px;
+  margin-top: 60px;
+}
+
+.company-name {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.tags {
+  margin-top: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #f0f2f5;
+  padding: 6px 12px;
+  margin-right: 8px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.follow-section {
+  text-align: right;
+}
+
+.followers {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.follow-btn {
+  margin-top: 8px;
+  padding: 10px 20px;
+  background-color: #275aff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.follow-btn:hover {
+  background-color: #174ae0;
+}
+
+.navigation-tabs {
+  display: flex;
+  padding: 0 20px;
+  border-top: 1px solid #ddd;
+}
+
+.tab {
+  padding: 14px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #666;
+}
+
+.tab.active {
+  font-weight: bold;
+  color: #000;
+  border-bottom: 3px solid #275aff;
+}
+
+.company-inner {
+    /* background-color: red; */
+    display: flex;
+    margin-top: -80px;
+}

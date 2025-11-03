@@ -1,0 +1,75 @@
+.orange-btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 999px;
+  background-color: #f26722;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  border: 2px solid #f26722;
+  transition: background-color 0.3s ease;
+}
+
+.orange-btn:hover {
+  border: 2px solid #f26722;
+  background: transparent;
+  color: #f26722;
+}
+
+.orange-outline-btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 999px;
+  background-color: transparent;
+  color: #f26722;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  border: 2px solid #f26722;
+  transition: background-color 0.3s ease;
+}
+
+.orange-outline-btn:hover {
+  border: 2px solid #f26722;
+  background: #f26722;
+  color: white;
+}
+
+.blue-btn {
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #2e6cd1;
+  border: 2px solid #2e6cd1;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.blue-btn:hover {
+  background: white;
+  color: #2e6cd1;
+}
+
+.blue-outline-btn {
+  padding: 10px 20px;
+  border: 2px solid #2e6cd1;
+  border-radius: 999px;
+  background: transparent;
+  color: #2e6cd1;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.blue-outline-btn:hover {
+  background: #2e6cd1;
+  color: white;
+}

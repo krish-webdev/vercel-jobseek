@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naukri Clone - Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons (needed for search icon) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="home.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm bg-white shadow-sm px-4 py-3">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="images/Naukri.png" alt="Logo" height="70" class="logo">
+            </a>
+            <div class="collapse navbar-collapse justify-content-center">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-4">
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#">Jobs</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#">Companies</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#">Services</a></li>
+                </ul>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+                <button class="btn btn-outline-primary rounded-pill px-3">Login</button>
+                <button class="btn btn-danger rounded-pill px-3">Register</button>
+                <a href="#" class="text-decoration-none text-muted fw-medium">For employers</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Search -->
+    <!-- Include this inside your HTML body -->
+    <section class="text-center py-5 bg-light">
+        <div class="container">
+            <!-- Heading -->
+            <h1 class="fw-bold display-5">Find your dream job now</h1>
+            <p class="lead text-muted mt-2">5 lakh+ jobs for you to explore</p>
+
+            <!-- Naukri-style Search Bar -->
+            <div class="search-bar-container mx-auto mt-4 shadow-sm d-flex align-items-center px-4 py-2">
+                <i class="bi bi-search fs-5 text-muted me-2"></i>
+
+                <input type="text" class="form-control border-0 shadow-none placeholder-text"
+                    placeholder="Enter skills / designations / companies" />
+
+                <div class="vr mx-2"></div>
+
+                <select class="form-select border-0 shadow-none placeholder-text">
+                    <option selected>Select experience</option>
+                    <option value=""></option><!--Add experience-->
+                </select>
+
+                <div class="vr mx-2"></div>
+
+                <input type="text" class="form-control border-0 shadow-none placeholder-text"
+                    placeholder="Enter location" />
+
+                <button class="btn btn-primary rounded-pill px-4 ms-3 fw-semibold">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Section -->
+    <!-- Banner Section (Replaced with Image) -->
+    <section class="my-5 text-center">
+        <img src="images/banner.png" alt="Naukri AI Banner" class="img-fluid rounded-4 shadow-sm">
+    </section>
+
+    <!-- Job Categories Section -->
+    <section class="container my-5">
+        <div class="d-flex flex-wrap gap-3 justify-content-center">
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-house fs-5"></i> <span>Remote</span> <i class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-buildings fs-5"></i> <span>MNC</span> <i class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-bar-chart-line fs-5"></i> <span>Analytics</span> <i
+                    class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-rocket fs-5"></i> <span>Startup</span> <i class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-mortarboard fs-5"></i> <span>Fresher</span> <i class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-currency-rupee fs-5"></i> <span>Banking & Finance</span> <i
+                    class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-graph-up-arrow fs-5"></i> <span>Data Science</span> <i
+                    class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-megaphone fs-5"></i> <span>Marketing</span> <i class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-clipboard-check fs-5"></i> <span>Project Mgmt</span> <i
+                    class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-award fs-5"></i> <span>Fortune 500</span> <i class="bi bi-chevron-right ms-auto"></i>
+            </a>
+            <a href="#" class="job-card d-flex align-items-center gap-2 text-decoration-none">
+                <i class="bi bi-person fs-5"></i> <span>HR</span> <i class="bi bi-chevron-right ms-auto"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Top Companies Hiring Now -->
+    <section class="container my-5">
+        <h3 class="fw-bold text-center mb-4">Top companies hiring now</h3>
+        <div id="companyCategoryCarousel" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-inner px-5">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="d-flex justify-content-between gap-4">
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">MNCs</h6>
+                            <small>2.2k+ are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/mnc1.gif">
+                                <img src="images/top compny/mnc2.gif">
+                                <img src="images/top compny/mnc3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Unicorns</h6>
+                            <small>97 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/uni1.gif">
+                                <img src="images/top compny/uni2.gif">
+                                <img src="images/top compny/uni3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">B2C</h6>
+                            <small>2.4k+ are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/b2c1.gif">
+                                <img src="images/top compny/b2c2.gif">
+                                <img src="images/top compny/b2c3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Internet</h6>
+                            <small>251 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/int1.gif">
+                                <img src="images/top compny/int2.gif">
+                                <img src="images/top compny/int3.gif">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-between gap-4">
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Healthcare</h6>
+                            <small>623 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/health1.gif">
+                                <img src="images/top compny/health2.gif">
+                                <img src="images/top compny/health3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Media</h6>
+                            <small>2k+ are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/med1.gif">
+                                <img src="images/top compny/med2.gif">
+                                <img src="images/top compny/med3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">FoodTech</h6>
+                            <small>1.8k+ are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/food1.gif">
+                                <img src="images/top compny/food2.gif">
+                                <img src="images/top compny/food3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Gaming</h6>
+                            <small>2.5k+ are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/game1.gif">
+                                <img src="images/top compny/game2.gif">
+                                <img src="images/top compny/game3.gif">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--slide 3-->
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-between gap-4">
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Fintech</h6>
+                            <small>125 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/fin1.gif">
+                                <img src="images/top compny/fin2.png">
+                                <img src="images/top compny/fin3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">EdTech</h6>
+                            <small>160 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/edtech1.gif">
+                                <img src="images/top compny/edtech2.gif">
+                                <img src="images/top compny/edtech3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Fortune 500</h6>
+                            <small>122 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/fort1.gif">
+                                <img src="images/top compny/fort2.gif">
+                                <img src="images/top compny/fort3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Startups</h6>
+                            <small>623 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/start1.gif">
+                                <img src="images/top compny/start2.gif">
+                                <img src="images/top compny/start3.gif">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--slide 4-->
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-between gap-4">
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Hospitality</h6>
+                            <small>84 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/hosp1.gif">
+                                <img src="images/top compny/hosp2.gif">
+                                <img src="images/top compny/hosp3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Banking & Finance</h6>
+                            <small>400 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/bank1.gif">
+                                <img src="images/top compny/bank2.gif">
+                                <img src="images/top compny/bank3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">Product</h6>
+                            <small>1.2k+ are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/prod1.gif">
+                                <img src="images/top compny/prod2.gif">
+                                <img src="images/top compny/prod3.gif">
+                            </div>
+                        </div>
+                        <div class="category-card text-center p-3">
+                            <h6 class="category-title">FMCG & Retail</h6>
+                            <small>167 are actively hiring</small>
+                            <div class="logo-list">
+                                <img src="images/top compny/fmcg1.gif">
+                                <img src="images/top compny/fmcg2.gif">
+                                <img src="images/top compny/fmcg3.gif">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Left/Right Buttons -->
+            <button class="carousel-control-prev custom-carousel-btn" type="button"
+                data-bs-target="#companyCategoryCarousel" data-bs-slide="prev">
+                <span class="carousel-control-icon bi bi-chevron-left"></span>
+            </button>
+            <button class="carousel-control-next custom-carousel-btn" type="button"
+                data-bs-target="#companyCategoryCarousel" data-bs-slide="next">
+                <span class="carousel-control-icon bi bi-chevron-right"></span>
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Featured Companies Section -->
+    <section class="container my-5 position-relative">
+        <h3 class="fw-bold text-center mb-4">Featured companies actively hiring</h3>
+
+        <div id="featuredCompaniesCarousel" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row g-4 justify-content-center">
+                        <!-- company 1 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center p-4 rounded-4 h-100">
+                                <img src="images/featured company/datamatics.gif" class="company-logo-lg mb-3 mx-auto">
+                                <h6 class="fw-bold mb-1">Datamatics</h6>
+                                <p class="text-muted small mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.4 |
+                                    2.2K+ reviews</p>
+                                <p class="text-muted small mb-3">Global digital solutions & technology company.</p>
+                                <a href="#" class="btn btn-light-blue mt-auto">View jobs</a>
+                            </div>
+                        </div>
+                        <!-- company 2 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center p-4 rounded-4 h-100">
+                                <img src="images/featured company/empower.gif" class="company-logo-lg mb-3 mx-auto">
+                                <h6 class="fw-bold mb-1">Empower</h6>
+                                <p class="text-muted small mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.9 |
+                                    295
+                                    reviews</p>
+                                <p class="text-muted small mb-3">We’re a financial services company.</p>
+                                <a href="#" class="btn btn-light-blue mt-auto">View jobs</a>
+                            </div>
+                        </div>
+                        <!-- company 3 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center p-4 rounded-4 h-100">
+                                <img src="images/featured company/cognizant.gif" class="company-logo-lg mb-3 mx-auto">
+                                <h6 class="fw-bold mb-1">Cognizant</h6>
+                                <p class="text-muted small mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.7 |
+                                    54.8K+ reviews</p>
+                                <p class="text-muted small mb-3">Leading ITeS company with global presence.</p>
+                                <a href="#" class="btn btn-light-blue mt-auto">View jobs</a>
+                            </div>
+                        </div>
+                        <!-- company 4 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center p-4 rounded-4 h-100">
+                                <img src="images/featured company/bp.gif" class="company-logo-lg mb-3 mx-auto">
+                                <h6 class="fw-bold mb-1">Bp</h6>
+                                <p class="text-muted small mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.8 |
+                                    471
+                                    reviews</p>
+                                <p class="text-muted small mb-3">We're with you</p>
+                                <a href="#" class="btn btn-light-blue mt-auto">View jobs</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <!-- Add cards 5-8 here using same structure -->
+                        <!-- Company Card 5 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center shadow-hover p-4 rounded-4 h-100">
+                                <img src="images/featured company/fis.gif" class="company-logo-lg mb-3">
+                                <h6 class="fw-bold">FIS</h6>
+                                <p class="text-muted mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.9 | 5.9k+
+                                    reviews</p>
+                                <p class="text-muted small">Global leader in financial services technology</p>
+                                <a href="#" class="btn btn-light-blue mt-2">View jobs</a>
+                            </div>
+                        </div>
+
+                        <!-- Company Card 6 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center shadow-hover p-4 rounded-4 h-100">
+                                <img src="images/featured company/reliance ind.gif" class="company-logo-lg mb-3">
+                                <h6 class="fw-bold">Reliance Industries (RIL)</h6>
+                                <p class="text-muted mb-1"><i class="bi bi-star-fill text-warning me-1"></i>4.0 | 17.6k+
+                                    reviews</p>
+                                <p class="text-muted small">Indian multinational conglomerate company</p>
+                                <a href="#" class="btn btn-light-blue mt-2">View jobs</a>
+                            </div>
+                        </div>
+
+                        <!-- Company Card 7 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center shadow-hover p-4 rounded-4 h-100">
+                                <img src="images/featured company/reliance reta.gif" class="company-logo-lg mb-3">
+                                <h6 class="fw-bold">Reliance Retail</h6>
+                                <p class="text-muted mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.9 | 24.3k+
+                                    reviews</p>
+                                <p class="text-muted small">Bulding india's largest retail company</p>
+                                <a href="#" class="btn btn-light-blue mt-2">View jobs</a>
+                            </div>
+                        </div>
+
+                        <!-- Company Card 8 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center shadow-hover p-4 rounded-4 h-100">
+                                <img src="images/featured company/bread.gif" class="company-logo-lg mb-3">
+                                <h6 class="fw-bold">Bread Financial</h6>
+                                <p class="text-muted mb-1"><i class="bi bi-star-fill text-warning me-1"></i>4.1 | 198
+                                    reviews</p>
+                                <p class="text-muted small">Personalizing experiences with tech.</p>
+                                <a href="#" class="btn btn-light-blue mt-2">View jobs</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <!-- Add cards 9-12 here using same structure -->
+                        <!-- Company Card 9 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center shadow-hover p-4 rounded-4 h-100">
+                                <img src="images/featured company/intellect.gif" class="company-logo-lg mb-3">
+                                <h6 class="fw-bold">Intellect Design Arena</h6>
+                                <p class="text-muted mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.9 | 2.2k+
+                                    reviews</p>
+                                <p class="text-muted small">World's largest,future-ready Enterprise FinTech company</p>
+                                <a href="#" class="btn btn-light-blue mt-2">View jobs</a>
+                            </div>
+                        </div>
+
+                        <!-- Company Card 10 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center shadow-hover p-4 rounded-4 h-100">
+                                <img src="images/featured company/lloyds.gif" class="company-logo-lg mb-3">
+                                <h6 class="fw-bold">Lloyds Technology Center</h6>
+                                <p class="text-muted mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.4 | 131
+                                    reviews</p>
+                                <p class="text-muted small">A tech and data company.</p>
+                                <a href="#" class="btn btn-light-blue mt-2">View jobs</a>
+                            </div>
+                        </div>
+
+                        <!-- Company Card 11 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center shadow-hover p-4 rounded-4 h-100">
+                                <img src="images/featured company/jpmorgan.gif" class="company-logo-lg mb-3">
+                                <h6 class="fw-bold">JPMorgan Chase Bank</h6>
+                                <p class="text-muted mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.9 | 6.8k+
+                                    reviews</p>
+                                <p class="text-muted small">Leader in financial services.</p>
+                                <a href="#" class="btn btn-light-blue mt-2">View jobs</a>
+                            </div>
+                        </div>
+
+                        <!-- Company Card 12 -->
+                        <div class="col-md-3 col-sm-6">
+                            <div class="featured-card text-center shadow-hover p-4 rounded-4 h-100">
+                                <img src="images/featured company/amagan.gif" class="company-logo-lg mb-3">
+                                <h6 class="fw-bold">Amgen Inc</h6>
+                                <p class="text-muted mb-1"><i class="bi bi-star-fill text-warning me-1"></i>3.3 | 28
+                                    reviews</p>
+                                <p class="text-muted small">LIVE.WIN.THRIVE</p>
+                                <a href="#" class="btn btn-light-blue mt-2">View jobs</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev custom-carousel-btn" type="button"
+                data-bs-target="#featuredCompaniesCarousel" data-bs-slide="prev">
+                <span class="carousel-control-icon">&lt;</span>
+            </button>
+            <button class="carousel-control-next custom-carousel-btn" type="button"
+                data-bs-target="#featuredCompaniesCarousel" data-bs-slide="next">
+                <span class="carousel-control-icon">&gt;</span>
+            </button>
+        </div>
+
+        <!-- Static Button -->
+        <div class="text-center mt-4">
+            <a href="#" class="btn btn-outline-primary rounded-pill px-4">View all companies</a>
+        </div>
+    </section>
+    <!-- Discover Jobs by Roles Section -->
+    <section class="container my-5">
+        <div class="row align-items-center bg-light-orange rounded-4 p-4 g-4">
+            <!-- Left Side -->
+            <div class="col-md-5 text-center text-md-start">
+                <img src="images/role-collection-ot.png" alt="Roles" class="img-fluid mb-3" style="width:1000px;">
+                <h4 class="fw-bold">Discover jobs across<br>popular roles</h4>
+                <p class="text-muted">Select a role and we'll show you relevant jobs for it!</p>
+            </div>
+
+            <!-- Right Side Carousel -->
+            <div class="col-md-7 position-relative">
+                <div id="roleCarousel" class="carousel slide" data-bs-ride="false">
+                    <div class="carousel-inner p-4 rounded-4 bg-white shadow-sm">
+
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Full Stack Developer</div>
+                                        <small class="text-muted">20.2K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Mobile / App Developer</div>
+                                        <small class="text-muted">3.1K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Front End Developer</div>
+                                        <small class="text-muted">5.2K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">DevOps Engineer</div>
+                                        <small class="text-muted">3.2K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Engineering Manager</div>
+                                        <small class="text-muted">1.6K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Technical Lead</div>
+                                        <small class="text-muted">11K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Automation Test Engineer</div>
+                                        <small class="text-muted">3.2K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Cyber Security</div>
+                                        <small class="text-muted">908 Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Technical Architect</div>
+                                        <small class="text-muted">5.5K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Business Analyst</div>
+                                        <small class="text-muted">4.9K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Data Scientist</div>
+                                        <small class="text-muted">1.4K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Program Manager</div>
+                                        <small class="text-muted">651 Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="carousel-item">
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Product Manager</div>
+                                        <small class="text-muted">1.3K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">UI/UX Designer</div>
+                                        <small class="text-muted">1.7K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Research Analyst</div>
+                                        <small class="text-muted">162 Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Branch Manager</div>
+                                        <small class="text-muted">369 Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Functional Consultant</div>
+                                        <small class="text-muted">5.2K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                                <div class="col-6">
+                                    <a href="#" class="role-card d-block p-3 rounded-3 text-decoration-none">
+                                        <div class="fw-semibold">Chartered Accountant</div>
+                                        <small class="text-muted">1K+ Jobs <i
+                                                class="bi bi-chevron-right ms-1"></i></small>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Arrow Buttons -->
+                    <button class="carousel-control-prev custom-arrow-btn prev" type="button"
+                        data-bs-target="#roleCarousel" data-bs-slide="prev">
+                        <span class="custom-arrow-icon bi bi-chevron-left"></span>
+                    </button>
+                    <button class="carousel-control-next custom-arrow-btn next" type="button"
+                        data-bs-target="#roleCarousel" data-bs-slide="next">
+                        <span class="custom-arrow-icon bi bi-chevron-right"></span>
+                    </button>
+
+                    <!-- Dots -->
+                    <div class="carousel-indicators custom-dots mt-3">
+                        <button type="button" data-bs-target="#roleCarousel" data-bs-slide-to="0" class="active"
+                            aria-current="true"></button>
+                        <button type="button" data-bs-target="#roleCarousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#roleCarousel" data-bs-slide-to="2"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

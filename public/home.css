@@ -1,0 +1,685 @@
+@import url('https://fonts.cdnfonts.com/css/satoshi');
+
+body {
+  font-family: 'Satoshi', sans-serif;
+  background-color: #f8f9fa !important;
+}
+
+/* Top Companies Carousel Custom Styles */
+.company-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  transition: transform 0.25s cubic-bezier(0.4, 2, 0.6, 1), box-shadow 0.2s;
+  min-height: 180px;
+  position: relative;
+}
+
+.company-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.13);
+  z-index: 2;
+}
+
+.company-logo {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f7f7f7;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.2s;
+}
+
+.company-card:hover .company-logo {
+  box-shadow: 0 2px 8px #eaf6fb;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 60% 60%;
+  background-color: #222 !important;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 48px;
+  height: 48px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-control-prev {
+  left: -32px;
+}
+
+.carousel-control-next {
+  right: -32px;
+}
+
+@media (max-width: 900px) {
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    left: 0 !important;
+    right: 0 !important;
+    top: auto;
+    bottom: -32px;
+    transform: none;
+  }
+}
+
+/* Animate.css fadeInUp (minimal for card) */
+.animate__animated.animate__fadeInUp {
+  animation-name: fadeInUp;
+  animation-duration: 0.7s;
+  animation-fill-mode: both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Global Font */
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Logo Styling */
+.logo {
+  height: 70px;
+  object-fit: contain;
+}
+
+/* Gradient Banner */
+.gradient-banner {
+  background: linear-gradient(to right, #00bfa5, #5ee7df);
+}
+
+/* Banner Image */
+img.img-fluid {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+/* Search Bar */
+.search-bar-container {
+  background-color: white;
+  border-radius: 50px;
+  max-width: 1000px;
+  height: 65px;
+}
+
+.search-bar-container input,
+.search-bar-container select {
+  background: transparent;
+  font-size: 0.95rem;
+  color: #5e6d82;
+}
+
+.search-bar-container input::placeholder,
+.search-bar-container select {
+  color: #8692a6;
+}
+
+.search-bar-container input:focus,
+.search-bar-container select:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+/* Divider line between search inputs */
+.vr {
+  width: 1px;
+  height: 30px;
+  background-color: #ccc;
+}
+
+/* Placeholder class override */
+.placeholder-text::placeholder {
+  color: #8692a6;
+}
+
+/* Job Cards */
+.job-card {
+  background: #fff;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  color: #2b2b2b;
+  min-width: 200px;
+  max-width: 260px;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.job-card:hover {
+  background-color: #f9f9f9;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Company Cards */
+.company-card {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.company-card:hover {
+  background-color: #f9f9f9;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Company Logos */
+.company-logo {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 4px;
+  max-width: 100%;
+}
+
+/* Section images (generic) */
+section img {
+  width: 80%;
+  height: auto;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .search-bar-container {
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .vr {
+    display: none;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .gradient-banner {
+    text-align: center;
+  }
+}
+
+.featured-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.shadow-hover:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.company-logo-lg {
+  max-height: 60px;
+  max-width: 100%;
+  object-fit: contain;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  border: 1px solid #c7c7c7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: #f15b6c;
+  background-color: #fafafa;
+
+}
+
+.home-company-logo {
+    width: 99%;
+    height: auto;
+    border-radius: 13px;
+}
+
+.btn-light-blue {
+  background-color: #e6f0ff;
+  color: #0b57d0;
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn-light-blue:hover {
+  background-color: #d0e3ff;
+  color: #0b57d0;
+}
+
+/* Light orange background */
+.bg-light-orange {
+  background-color: #fff3e0;
+}
+
+/* Role Card */
+.role-card {
+  border: 1px solid #e2e8f0;
+  background-color: #fff;
+  transition: 0.2s ease;
+  color: #333;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.role-card:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+/* Carousel Buttons */
+.custom-arrow-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: 1px solid #ddd;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.custom-arrow-icon {
+  font-size: 18px;
+  color: #333;
+}
+
+.custom-arrow-btn.prev {
+  left: -18px;
+}
+
+.custom-arrow-btn.next {
+  right: -18px;
+}
+
+/* Carousel Dots */
+.carousel-indicators.custom-dots {
+  position: static;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 8px;
+}
+
+.carousel-indicators.custom-dots button {
+  width: 8px;
+  height: 8px;
+  background: #ccc;
+  border-radius: 50%;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.carousel-indicators.custom-dots .active {
+  background: #333;
+  width: 10px;
+  height: 10px;
+}
+
+.bg-light-orange {
+  background: linear-gradient(to right, #fff6f1, #fff1e8);
+  border-radius: 24px;
+}
+
+/* The magic: floating effect */
+.floating-card-box {
+  position: relative;
+  top: 0;
+  right: -40px;
+  /* Push out from container */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+  border-radius: 20px;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+  .floating-card-box {
+    right: 0;
+    margin-top: 20px;
+  }
+}
+
+/* Carousel Container */
+.carousel-container {
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Carousel Track */
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.4s ease;
+}
+
+/* Category Card */
+.category-card {
+  background-color: #fff;
+  border-radius: 16px;
+  min-width: 250px;
+  max-width: 250px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Company logos inside card */
+.company-icon {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  background: #f9f9f9;
+  border-radius: 6px;
+  padding: 4px;
+}
+
+/* Carousel Buttons */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  transition: 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background: #f1f1f1;
+}
+
+.carousel-prev {
+  left: -20px;
+}
+
+.carousel-next {
+  right: -20px;
+}
+
+@media (max-width: 768px) {
+  .category-card {
+    min-width: 200px;
+    max-width: 200px;
+  }
+
+  .carousel-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+}
+
+.company-category-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  min-width: 260px;
+  transition: 0.3s ease;
+}
+
+.company-category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.company-icons img {
+  height: 30px;
+  width: 30px;
+  object-fit: contain;
+  margin: 5px;
+  border-radius: 8px;
+  background: #f8f9fa;
+  padding: 2px;
+}
+
+/* Carousel */
+.category-carousel {
+  display: flex;
+  overflow: hidden;
+}
+
+.carousel-slide {
+  flex: 0 0 100%;
+  justify-content: center;
+}
+
+.transition {
+  transition: transform 0.6s ease;
+}
+
+/* Buttons */
+.carousel-btn {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  padding: 10px;
+  z-index: 5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.carousel-btn:hover {
+  background: #f1f1f1;
+}
+
+.carousel-btn.left {
+  left: -15px;
+}
+
+.carousel-btn.right {
+  right: -15px;
+}
+
+.category-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+  padding: 20px;
+  transition: all 0.3s ease;
+  min-width: 220px;
+  flex: 0 0 auto;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.logo-list {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.logo-list img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f9f9f9;
+  padding: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.category-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #212529;
+}
+
+/* Custom Carousel Buttons */
+.custom-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.custom-carousel-btn:hover {
+  background-color: #f5f5f5;
+}
+
+.carousel-control-prev {
+  left: -24px;
+}
+
+.carousel-control-next {
+  right: -24px;
+}
+
+.carousel-control-icon {
+  font-size: 20px;
+  color: #2e3c58;
+}
+
+/* featured compny*/
+.featured-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 50%;
+  min-height: 300px;
+  text-align: center;
+}
+
+.featured-card h6 {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+  min-height: 38px;
+}
+
+.featured-card p {
+  color: #6c757d;
+  font-size: 14px;
+  margin-bottom: 0.4rem;
+  line-height: 1.4;
+}
+
+.featured-card .description {
+  flex-grow: 1;
+  margin-bottom: 1rem;
+}
+
+.featured-card .btn {
+  margin-top: 60%;
+}
+
+.btn-light-blue {
+  background-color: #e6f0ff;
+  color: #0b57d0;
+  font-weight: 500;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.btn-light-blue:hover {
+  background-color: #d0e3ff;
+}
+
+.bg-red {
+  background: linear-gradient(to right, #ff68687a, #ffffff86);
+  color: red;
+  border: 1px solid #c5c5c5ff;
+}
+
+.bg-green {
+  background: linear-gradient(to right, #68ff707a, #ffffff86);
+  color: green;
+  border: 1px solid #c5c5c5ff;
+}
+
+.bg-orange {
+  background: linear-gradient(to right, #ffc65b7a, #ffffff86);
+  color: #e39e1fff;
+  border: 1px solid #c5c5c5ff;
+}
+
+.bg-sky {
+  background: linear-gradient(to right, #5bfaff7a, #ffffff86);
+  color: #27ecf3ff;
+  border: 1px solid #c5c5c5ff;
+}
+
+.bg-pink {
+  background: linear-gradient(to right, #fa7de87a, #ffffff86);
+  color: #ff00eeff;
+  border: 1px solid #c5c5c5ff;
+}
+
+.bg-purple {
+  background: linear-gradient(to right, #dd7dfa7a, #ffffff86);
+  color: purple;
+  border: 1px solid #c5c5c5ff;
+}
+
+.bg-blue {
+  background: linear-gradient(to right, #7d85fa7a, #ffffff86);
+  color: blue;
+  border: 1px solid #c5c5c5ff;
+}
+
+

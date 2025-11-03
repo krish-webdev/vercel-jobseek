@@ -1,0 +1,298 @@
+@import url('https://fonts.cdnfonts.com/css/satoshi');
+
+body {
+    font-family: 'Satoshi', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.job-card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.job-card {
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 20px 24px;
+    margin: 30px auto;
+    max-width: 900px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.company-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #f15b6c;
+    background-color: #fafafa;
+    position: absolute;
+    top: 20px;
+    right: 24px;
+}
+
+.job-title {
+    color: #121224;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 23px;
+}
+
+.company-name {
+    font-weight: 500;
+    font-size: 14px;
+    color: #474d6a;
+    margin-top: 2px;
+}
+
+.job-meta span {
+    color: #474d6a;
+    margin-right: 18px;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+.job-meta i {
+    margin-right: 4px;
+    color: #474d6a;
+}
+
+.job-description {
+    font-size: 0.92rem;
+    color: #444;
+    margin: 12px 0 8px;
+}
+
+.skills span {
+    font-size: 0.8rem;
+    color: #007bff;
+    margin-right: 12px;
+    white-space: nowrap;
+}
+
+.posted-date {
+    font-size: 0.75rem;
+    color: #888;
+    margin-top: 12px;
+}
+
+.skill-tag {
+    padding: 2px 6px;
+    border: 1px solid #dcdfe3;
+    border-radius: 20px;
+    background-color: #ffffff;
+    color: #3c4043;
+    font-size: 11px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.company-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.bg-red {
+    background: linear-gradient(to right, #ff68687a, #ffffff86);
+    color: red;
+    border: 1px solid #c5c5c5ff;
+}
+
+.bg-green {
+    background: linear-gradient(to right, #68ff707a, #ffffff86);
+    color: green;
+    border: 1px solid #c5c5c5ff;
+}
+
+.bg-orange {
+    background: linear-gradient(to right, #ffc65b7a, #ffffff86);
+    color: #e39e1fff;
+    border: 1px solid #c5c5c5ff;
+}
+
+.bg-sky {
+    background: linear-gradient(to right, #5bfaff7a, #ffffff86);
+    color: #27ecf3ff;
+    border: 1px solid #c5c5c5ff;
+}
+
+.bg-pink {
+    background: linear-gradient(to right, #fa7de87a, #ffffff86);
+    color: #ff00eeff;
+    border: 1px solid #c5c5c5ff;
+}
+
+.bg-purple {
+    background: linear-gradient(to right, #dd7dfa7a, #ffffff86);
+    color: purple;
+    border: 1px solid #c5c5c5ff;
+}
+
+.bg-blue {
+    background: linear-gradient(to right, #7d85fa7a, #ffffff86);
+    color: blue;
+    border: 1px solid #c5c5c5ff;
+}
+
+.filter-box {
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 20px 24px;
+    margin: 30px auto;
+    max-width: 900px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.job-description h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.job-description ul {
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+.job-description li {
+    margin-bottom: 8px;
+    font-size: 0.92rem;
+    color: #444;
+}
+
+.read-more-link {
+    font-size: 0.85rem;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.skills {
+    margin-top: 20px !important;
+    margin-bottom: 10px !important;
+}
+
+.skills h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.skills p {
+    font-size: 0.8rem;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tag {
+    margin-top: 10px;
+    padding: 2px 6px;
+    border: 1px solid #dcdfe3;
+    border-radius: 20px;
+    background-color: #ffffff;
+    color: #3c4043 !important;
+    font-size: 11px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.border-right {
+    border-right: 1.5px solid #e7e7f1;
+    padding: 0 10px 0 0;
+    margin-right: 10px !important;
+}
+
+.post-date {
+    border-top: 1.5px solid #e7e7f1;
+    margin-top: 20px !important;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.post-data-inside {
+    display: flex;
+}
+
+.apply-btn {
+    margin-top: 20px;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: #2563eb;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.apply-btn:hover {
+    background-color: #1e4fd1;
+}
+
+.apply-cancel-btn {
+    margin-top: 20px;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    border: 1px solid #f26722;
+    cursor: pointer;
+    background-color: #f26722;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.apply-cancel-btn:hover {
+    background-color: white;
+    color: #f26722;
+}
+
+.description-etc {
+    margin-bottom: 20px;
+}
+
+.light-span {
+    color: #474d6a !important;
+    margin-right: 18px;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+.dark-span {
+    color: #121224 !important;
+    margin-right: 5px !important;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+}
